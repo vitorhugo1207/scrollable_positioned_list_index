@@ -62,8 +62,7 @@ class OutlineListItem extends StatelessWidget {
           fontWeight: FontWeight.bold,
           color: theme.primaryColor,
         );
-    final effectiveHoverColor = hoverColor ??
-        theme.hoverColor;
+    final effectiveHoverColor = hoverColor ?? theme.hoverColor;
     final effectiveActiveIndicatorColor =
         activeIndicatorColor ?? theme.primaryColor;
 
@@ -123,7 +122,8 @@ class OutlineListItem extends StatelessWidget {
               Expanded(
                 child: Text(
                   item.title,
-                  style: isActive ? effectiveActiveTextStyle : effectiveTextStyle,
+                  style:
+                      isActive ? effectiveActiveTextStyle : effectiveTextStyle,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),

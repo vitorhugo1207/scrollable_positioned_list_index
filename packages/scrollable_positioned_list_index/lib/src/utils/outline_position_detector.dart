@@ -37,7 +37,8 @@ class OutlinePositionDetector {
       // Consider items that are at or above the viewport top
       if (position.dy <= viewportTopOffset + renderBox.size.height &&
           position.dy + renderBox.size.height > viewportTopOffset) {
-        if (position.dy >= viewportTopOffset - 10 && distance < closestDistance) {
+        if (position.dy >= viewportTopOffset - 10 &&
+            distance < closestDistance) {
           closestDistance = distance;
           closestItem = item;
         }

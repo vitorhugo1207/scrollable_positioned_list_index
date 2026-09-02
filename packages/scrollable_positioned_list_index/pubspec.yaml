@@ -1,14 +1,13 @@
 name: scrollable_positioned_list_index
-description: >
-  A Flutter widget that provides a synchronized, navigable outline index for scrollable lists, 
-  allowing easy section jumping and current position highlighting.
-version: 0.1.0
-homepage: https://github.com/vitorhugo1207/scrollable_positioned_list_index
-repository: https://github.com/vitorhugo1207/scrollable_positioned_list_index
+description: A Flutter widget that adds a navigable outline panel to long, scrollable content.
+version: 0.1.1
+homepage: https://github.com/vitorhugo-dotnet/navigable-outline-index-widget
+repository: https://github.com/vitorhugo-dotnet/navigable-outline-index-widget
+issue_tracker: https://github.com/vitorhugo-dotnet/navigable-outline-index-widget/issues
 
 environment:
-  sdk: '>=2.17.0 <4.0.0'
-  flutter: '>=3.0.0'
+  sdk: '>=3.6.0 <4.0.0'
+  flutter: '>=3.27.0'
 
 dependencies:
   flutter:
@@ -20,8 +19,8 @@ dev_dependencies:
   flutter_lints: ^3.0.0
 
 topics:
-  - scroll
-  - list
+  - flutter
+  - scrolling
   - navigation
-  - index
   - outline
+  - table-of-contents

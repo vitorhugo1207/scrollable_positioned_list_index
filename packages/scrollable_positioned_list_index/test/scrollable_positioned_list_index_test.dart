@@ -488,7 +488,7 @@ void main() {
             body: ScrollableOutlineIndex(
               items: items,
               triggerMode: OutlineTriggerMode.tap,
-              child: Container(
+              child: SizedBox(
                 key: key,
                 height: 200,
                 child: const Text('Content'),
@@ -518,7 +518,8 @@ void main() {
   group('OutlineTriggerMode enum', () {
     test('has hover, tap, and both values', () {
       expect(OutlineTriggerMode.values.length, 3);
-      expect(OutlineTriggerMode.values.contains(OutlineTriggerMode.hover), true);
+      expect(
+          OutlineTriggerMode.values.contains(OutlineTriggerMode.hover), true);
       expect(OutlineTriggerMode.values.contains(OutlineTriggerMode.tap), true);
       expect(OutlineTriggerMode.values.contains(OutlineTriggerMode.both), true);
     });

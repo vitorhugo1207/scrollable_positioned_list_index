@@ -1,3 +1,8 @@
+## 0.1.1
+
+* Add pub.dev metadata, README documentation, and automated publishing support.
+* Fix the example smoke test and package analysis warnings.
+
 ## 0.1.0
 
 * Initial release
